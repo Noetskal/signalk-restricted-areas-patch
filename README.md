@@ -8,8 +8,10 @@ Statt nur „restricted area“ steht im Alarm, was für wen gilt.
 Auf dem Signal-K-Rechner ausführen, mit dem Benutzer, unter dem Signal K läuft. Danach Signal K neu starten.
 
 ```sh
-npx github:Noetskal/signalk-restricted-areas-patch --quiet
+npx --allow-git=all github:Noetskal/signalk-restricted-areas-patch --quiet
 ```
+
+npm 12 und neuer lädt Pakete von GitHub nur mit `--allow-git=all`.
 
 | Option | Wirkung |
 |---|---|
@@ -20,7 +22,7 @@ npx github:Noetskal/signalk-restricted-areas-patch --quiet
 Liegt der Signal-K-Ordner nicht unter `~/.signalk`:
 
 ```sh
-SIGNALK_NODE_CONFIG_DIR=/pfad/zu/.signalk npx github:Noetskal/signalk-restricted-areas-patch --quiet
+SIGNALK_NODE_CONFIG_DIR=/pfad/zu/.signalk npx --allow-git=all github:Noetskal/signalk-restricted-areas-patch --quiet
 ```
 
 ## Nach einem Plugin-Update
